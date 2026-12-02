@@ -1,4 +1,4 @@
-# Smart Bachpan
+# Smart-Bachpan
 
 Kids learning app in Marathi, Hindi and English by Parab Enterprises (परब एंटरप्रायझेस).
 
