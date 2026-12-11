@@ -9,3 +9,5 @@ Kids learning app in Marathi, Hindi and English by Parab Enterprises (परब 
 Live: https://parabenterprises01-creator.github.io/smart-bachpan/
 
 Support: support.parabenterprises@gmail.com
+
+© 2026 Parab Enterprises (परब एंटरप्रायझेस). All rights reserved. The code, content and images in this repository may not be copied, modified or redistributed without written permission.
