@@ -116,9 +116,9 @@ function a0_0x5e2e(_0x79641d,_0x24854a){_0x79641d=_0x79641d-0x7d;const _0xfffc94
 </script>
 <script>(()=>{const T={mr:["परब एंटरप्रायझेस","ॲप बनवणाऱ्यांची इतर ॲप्स आणि संपर्क. हे पान ब्राउजरमध्ये उघडते.","आमची ॲप्स · Join us"],hi:["परब एंटरप्राइज़ेस","ऐप बनाने वालों के दूसरे ऐप्स और संपर्क। यह पेज ब्राउज़र में खुलता है।","हमारे ऐप्स · Join us"],en:["Parab Enterprises","Other apps by the makers of this app, and contact. Opens in your browser.","Our apps · Join us"]};const app=document.getElementById("app");if(!app)return;const add=()=>{if(!app.querySelector('[data-go="voice"]')||document.getElementById("peApps"))return;const l=document.documentElement.lang,t=T[l]||T.mr,b=document.createElement("div");b.className="box";b.id="peApps";b.style.marginTop="16px";const h=document.createElement("h2");h.style.marginTop="0";h.textContent="🏢 "+t[0];const p=document.createElement("p");p.className="muted";p.textContent=t[1];const a=document.createElement("a");a.className="btn";a.style.display="inline-block";a.style.textDecoration="none";a.href="https://parabenterprises01-creator.github.io/apps/?from=sb"+(l==="en"?"&lang=en":"");a.target="_blank";a.rel="noopener";a.textContent=t[2];b.append(h,p,a);app.appendChild(b)};new MutationObserver(add).observe(app,{childList:true});add()})();</script>
 <script>
-// Smart Bachpan — नागरी भान (civic sense) content. [mr, hi, en]
+// Smart Bachpan — सामाजिक भान (civic sense) content. [mr, hi, en]
 const CV_U={
-title:['नागरी भान','नागरिक बोध','Civic sense'],
+title:['सामाजिक भान','सामाजिक चेतना','Social consciousness'],
 sub:['चला, चांगले नागरिक बनूया!','चलो, अच्छे नागरिक बनें!','Let’s be good citizens!'],
 back:['← मागे','← पीछे','← Back'],
 deedH:['🌟 आजचं चांगलं काम','🌟 आज का अच्छा काम','🌟 Today’s good deed'],
@@ -236,7 +236,7 @@ const CV_T=[
  tips:[['बस किंवा ट्रेनमध्ये मोबाईलचा आवाज बंद ठेवा किंवा हेडफोन वापरा.','बस या ट्रेन में मोबाइल की आवाज़ बंद रखो या हेडफ़ोन लगाओ।','On buses and trains, keep the phone on silent or use headphones.'],['विनाकारण हॉर्न वाजवू नका, असे मोठ्यांनाही प्रेमाने सांगा.','बिना वजह हॉर्न मत बजाओ, यह बड़ों को भी प्यार से बताओ।','Gently remind grown-ups not to honk without reason.']],
  x:{q:['वाचनालयात मित्र मोबाईलवर मोठ्याने व्हिडिओ पाहत आहे. तुम्ही काय कराल?','पुस्तकालय में दोस्त मोबाइल पर ज़ोर से वीडियो देख रहा है। आप क्या करेंगे?','In the library, a friend is watching a video loudly on a phone. What will you do?'],
    o:[['आपणही आवाज वाढवणे','खुद भी आवाज़ बढ़ाना','Turn up your own volume too'],['हळूच आवाज बंद करायला किंवा बाहेर जायला सांगणे','धीरे से आवाज़ बंद करने या बाहर जाने को कहना','Quietly ask them to mute it or step outside'],['ओरडून गप्प बसायला सांगणे','चिल्लाकर चुप कराना','Shout at them to be quiet']],ok:1,
-   w:['इतरांचा विचार करणे हेच नागरी भान. ओरडल्याने गोंगाट आणखी वाढतो.','दूसरों का ख़याल रखना ही नागरिक बोध है। चिल्लाने से शोर और बढ़ता है।','Thinking of others is civic sense. Shouting only adds more noise.']},
+   w:['इतरांचा विचार करणे हेच सामाजिक भान. ओरडल्याने गोंगाट आणखी वाढतो.','दूसरों का ख़याल रखना ही सामाजिक चेतना है। चिल्लाने से शोर और बढ़ता है।','Thinking of others is social consciousness. Shouting only adds more noise.']},
  tf:[[['दवाखान्याजवळ हॉर्न वाजवू नये.','अस्पताल के पास हॉर्न नहीं बजाना चाहिए।','We should not honk near a hospital.'],true],[['रात्री उशिरा मोठ्याने गाणी लावल्याने कोणालाही त्रास होत नाही.','देर रात तेज़ गाने बजाने से किसी को परेशानी नहीं होती।','Playing loud music late at night bothers nobody.'],false]]}
 ];
 // 13-16 only (shown when that age group is turned on)
@@ -301,7 +301,7 @@ const CV_WEEK=[
 ['📣',['या आठवड्यात कुटुंबाला एक नागरी नियम शिकवा आणि सर्वांनी तो पाळा.','इस हफ़्ते परिवार को एक नागरिक नियम सिखाओ और सब उसे निभाएँ।','This week, teach your family one civic rule and all follow it together.']]
 ];
 
-// Smart Bachpan — नागरी भान screen. Uses the app's global functions addStars, say, toast, beep, timeOver, go.
+// Smart Bachpan — सामाजिक भान screen. Uses the app's global functions addStars, say, toast, beep, timeOver, go.
 // The app keeps its state in localStorage 'smartbachpan_v1' (read-only here); civic progress lives in its own key.
 (()=>{
 const app=document.getElementById('app');if(!app||typeof addStars!=='function')return;
